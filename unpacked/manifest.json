@@ -1,0 +1,77 @@
+{
+  "source": "FWUP0012.DAT",
+  "sha256": "98fe4537ccff6fcaf166fe5f7f94d3109e6de562dae12484338ad7c145798d40",
+  "kind": "LENGTH=",
+  "sections": [
+    {
+      "index": 0,
+      "headerOffset": 0,
+      "dataOffset": 256,
+      "length": 6649856,
+      "version": "C5932-v91",
+      "dvr": "2.21",
+      "flashOffset": 0,
+      "expectedSum": 817049692,
+      "actualSum": 817049692,
+      "sumMatches": true,
+      "headerLine": "LENGTH=6649856 C5932 VER=C5932-v91 DVR=2.21 SUM=817049692 ND1 IPL PTBL A9262",
+      "file": "section_00_0x100.bin"
+    },
+    {
+      "index": 1,
+      "headerOffset": 6650116,
+      "dataOffset": 6650368,
+      "length": 13751296,
+      "version": "C5932-v91",
+      "dvr": "2.21",
+      "flashOffset": 19922944,
+      "expectedSum": 1047697821,
+      "actualSum": 1047697821,
+      "sumMatches": true,
+      "headerLine": "LENGTH=13751296 C5932 VER=C5932-v91 DVR=2.21 SUM=1047697821 OFFSET=19922944",
+      "file": "section_01_0x657a00.bin"
+    },
+    {
+      "index": 2,
+      "headerOffset": 20401668,
+      "dataOffset": 20401920,
+      "length": 131072,
+      "version": "C5932-v91",
+      "dvr": "2.21",
+      "flashOffset": 0,
+      "expectedSum": 3718611,
+      "actualSum": 3718611,
+      "sumMatches": true,
+      "headerLine": "LENGTH=131072 C5932 VER=C5932-v91 DVR=2.21 SUM=3718611",
+      "file": "section_02_0x1374f00.bin"
+    },
+    {
+      "index": 3,
+      "headerOffset": 20532997,
+      "dataOffset": 20533248,
+      "length": 4096,
+      "version": "C5932-v91",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2523,
+      "actualSum": 2523,
+      "sumMatches": true,
+      "headerLine": "LENGTH=4096  C5932 VER=C5932-v91 SUM=2523",
+      "file": "section_03_0x1395000.bin"
+    },
+    {
+      "index": 4,
+      "headerOffset": 20537350,
+      "dataOffset": 20537600,
+      "length": 23808,
+      "version": "C5932-v91",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2371904,
+      "actualSum": 2371904,
+      "sumMatches": true,
+      "headerLine": "LENGTH=23808  C5932 VER=C5932-v91 SUM=2371904",
+      "file": "section_04_0x1396100.bin"
+    }
+  ]
+}
